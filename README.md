@@ -1,6 +1,6 @@
 # Hey! I'm Anwesha!
 
-🎓 I recently completed my MSc in **Astrophysics** at the **University of Glasgow** 
+🎓 I recently completed my MSc in **Astrophysics** from the **University of Glasgow** 
 
 🔭 My master's dissertation focused on **LIGO-style interferometers**, **noise budget modelling** using `pygwinc`, and **optical simulations** using `FINESSE 3`.  
 
