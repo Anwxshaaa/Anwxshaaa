@@ -4,7 +4,7 @@
 
 🔭 My master's dissertation focused on **LIGO-style interferometers**, **noise budget modelling** using `pygwinc`, and **optical simulations** using `FINESSE 3`.  
 
-💻 I am keen to pursue a PhD in gravitational wave astrophysics and continue exploring the universe through these ripples in spacetime!
+💻 I am keen to pursue a PhD in  astrophysics and continue exploring the universe!
 
 ⭐️ Beyond academia, I’m an avid reader and writer, always curious about stories — in books, in science, and in people.
 
